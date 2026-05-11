@@ -37,3 +37,6 @@ I've noticed that not only images on the web are copyright protected but also te
 
 ### Properly using git
 Even though I'm familiar with git for a long time, I've stuck to the idea of commiting small changes and following the guidelines for a good commit message.
+
+### Using markdown language
+Even though not explicitly taught by The Odin Project so far, I've learned a bit a bout the usage of markdown language in order to manipulate the README.md file for the overall github project.
